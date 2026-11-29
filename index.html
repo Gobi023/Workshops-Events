@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#4d32a8">
+    <meta name="description" content="Find your next campus workshop. Learn something new, meet your people, and make something great.">
+    <title>CampusCraft — Learn it. Make it. Share it.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="#home" aria-label="CampusCraft home">
+          <span class="brand-mark" aria-hidden="true">C</span>
+          <span>campus<span class="brand-accent">craft</span></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+          <span class="sr-only">Toggle navigation</span>
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+          <a href="#home">Home</a>
+          <a href="#workshops">Workshops</a>
+          <a href="#schedule">Schedule</a>
+          <a href="#register">Register</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <a class="button button-small nav-cta" href="#register">Save your seat <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero section" id="home">
+        <div class="hero-shape hero-shape-one" aria-hidden="true"></div>
+        <div class="hero-shape hero-shape-two" aria-hidden="true"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEXT BIG IDEA STARTS HERE</p>
+            <h1>Curious minds.<br>Creative <span class="highlight">hands.</span></h1>
+            <p class="hero-description">Try something new, meet your people, and leave with a skill you can actually use. Your campus is full of possibilities.</p>
+            <div class="hero-actions">
+              <a class="button" href="#workshops">Explore workshops <span aria-hidden="true">→</span></a>
+              <a class="text-link" href="#schedule">See the schedule <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="hero-note">
+              <div class="avatar-stack" aria-hidden="true">
+                <span>J</span><span>M</span><span>A</span><span>+</span>
+              </div>
+              <p><strong>Good things happen together.</strong><br>Come as you are. No experience needed.</p>
+            </div>
+          </div>
+          <div class="hero-art" aria-label="Students collaborating at a creative workshop">
+            <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=1100&q=85" alt="Students working together around a table">
+            <div class="floating-note note-top"><span class="note-icon" aria-hidden="true">✦</span><span>Make room<br>for new ideas</span></div>
+            <div class="floating-note note-bottom"><span class="note-calendar" aria-hidden="true">15</span><span><strong>Next up</strong><br>Creative Coding</span></div>
+            <div class="art-caption"><span class="caption-dot"></span> LEARN BY DOING</div>
+          </div>
+        </div>
+        <div class="hero-bottom container">
+          <span>SMALL GROUPS, BIG IDEAS</span>
+          <span class="hero-bottom-line"></span>
+          <span>MADE FOR EVERY STUDENT</span>
+        </div>
+      </section>
+
+      <section class="countdown-band" aria-labelledby="countdown-title">
+        <div class="container countdown-inner">
+          <div class="countdown-copy">
+            <span class="countdown-spark" aria-hidden="true">✳</span>
+            <div>
+              <p class="countdown-label">UP NEXT · <span id="countdown-date">JAN 15, 2027</span></p>
+              <h2 id="countdown-title">Creative Coding for Beginners</h2>
+            </div>
+          </div>
+          <div class="countdown-clock" aria-label="Time until the next workshop">
+            <div><span id="days">--</span><small>days</small></div><b>:</b>
+            <div><span id="hours">--</span><small>hrs</small></div><b>:</b>
+            <div><span id="minutes">--</span><small>min</small></div><b>:</b>
+            <div><span id="seconds">--</span><small>sec</small></div>
+          </div>
+          <a class="countdown-link" href="#register">Count me in <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="section workshops-section" id="workshops">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow"><span class="eyebrow-dot"></span> PICK YOUR NEXT ADVENTURE</p>
+              <h2>Workshops worth<br>showing up for<span class="period">.</span></h2>
+            </div>
+            <p class="section-intro">No long lectures. Just friendly people, hands-on projects, and something new to take away.</p>
+          </div>
+          <div class="workshop-grid">
+            <article class="workshop-card">
+              <a class="card-image" href="#register" aria-label="Register for Creative Coding for Beginners">
+                <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=850&q=80" alt="Laptop open to a coding project" loading="lazy">
+                <span class="card-tag tag-lilac">TECH · BEGINNER</span>
+                <span class="card-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="card-content">
+                <div class="card-date"><span aria-hidden="true">◷</span> JAN 15, 2027 <span class="date-divider">·</span> 10:00 AM</div>
+                <h3>Creative Coding for Beginners</h3>
+                <p>Make a tiny interactive webpage and learn the magic behind HTML, CSS, and JavaScript. No experience needed.</p>
+                <div class="card-footer"><span>📍 Innovation Lab, Room 204</span><a href="#register" aria-label="Register for Creative Coding for Beginners">Join in <span aria-hidden="true">→</span></a></div>
+              </div>
+            </article>
+            <article class="workshop-card">
+              <a class="card-image" href="#register" aria-label="Register for Your First Great Presentation">
+                <img src="https://images.unsplash.com/photo-1475721027785-f74eccf877e2?auto=format&fit=crop&w=850&q=80" alt="Speaker presenting ideas to a group" loading="lazy">
+                <span class="card-tag tag-blue">COMMUNITY · ALL LEVELS</span>
+                <span class="card-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="card-content">
+                <div class="card-date"><span aria-hidden="true">◷</span> JAN 22, 2027 <span class="date-divider">·</span> 2:00 PM</div>
+                <h3>Your First Great Presentation</h3>
+                <p>Turn nervous energy into a story people remember. Practice in a relaxed space with friendly feedback.</p>
+                <div class="card-footer"><span>📍 Student Hub, Hall B</span><a href="#register" aria-label="Register for Your First Great Presentation">Join in <span aria-hidden="true">→</span></a></div>
+              </div>
+            </article>
+            <article class="workshop-card">
+              <a class="card-image" href="#register" aria-label="Register for InnovateX">
+                <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=850&q=80" alt="Students collaborating on a creative project" loading="lazy">
+                <span class="card-tag tag-lilac">IDEAS · ALL LEVELS</span>
+                <span class="card-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="card-content">
+                <div class="card-date"><span aria-hidden="true">◷</span> JAN 31, 2027 <span class="date-divider">·</span> 2:00 PM — 4:00 PM</div>
+                <h3>InnovateX</h3>
+                <p>Explore. Create. Transform. Bring your curiosity and turn fresh ideas into something real.</p>
+                <div class="card-footer"><span>📍 Mini Auditorium</span><a href="#register" aria-label="Register for InnovateX">Join in <span aria-hidden="true">→</span></a></div>
+              </div>
+            </article>
+            <article class="workshop-card">
+              <a class="card-image" href="#register" aria-label="Register for Design Thinking, Made Simple">
+                <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=850&q=80" alt="Small team sharing ideas around a table" loading="lazy">
+                <span class="card-tag tag-peach">DESIGN · BEGINNER</span>
+                <span class="card-arrow" aria-hidden="true">↗</span>
+              </a>
+              <div class="card-content">
+                <div class="card-date"><span aria-hidden="true">◷</span> FEB 5, 2027 <span class="date-divider">·</span> 11:00 AM</div>
+                <h3>Design Thinking, Made Simple</h3>
+                <p>Go from “what if?” to a first sketch. Team up, get creative, and build a solution to a real campus challenge.</p>
+                <div class="card-footer"><span>📍 Design Studio, Room 12</span><a href="#register" aria-label="Register for Design Thinking, Made Simple">Join in <span aria-hidden="true">→</span></a></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section schedule-section" id="schedule">
+        <div class="container schedule-grid">
+          <div class="schedule-heading">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> SAVE THE DATES</p>
+            <h2>A little plan.<br>A lot of <span class="highlight">possibility.</span></h2>
+            <p>Pick a session that fits your day. Every workshop includes time to try things out and ask all your questions.</p>
+            <a class="button button-light" href="#register">Find your seat <span aria-hidden="true">→</span></a>
+            <div class="schedule-doodle" aria-hidden="true">✳</div>
+          </div>
+          <div class="schedule-list" aria-label="Workshop schedule">
+            <article class="schedule-row">
+              <div class="schedule-date"><span>JAN</span><strong>15</strong><small>FRI</small></div>
+              <div class="schedule-details"><span class="schedule-time">10:00 AM — 12:00 PM</span><h3>Creative Coding for Beginners</h3><span class="schedule-venue">Innovation Lab, Room 204</span></div>
+              <span class="schedule-number">01</span>
+            </article>
+            <article class="schedule-row">
+              <div class="schedule-date"><span>JAN</span><strong>22</strong><small>FRI</small></div>
+              <div class="schedule-details"><span class="schedule-time">2:00 PM — 4:00 PM</span><h3>Your First Great Presentation</h3><span class="schedule-venue">Student Hub, Hall B</span></div>
+              <span class="schedule-number">02</span>
+            </article>
+            <article class="schedule-row">
+              <div class="schedule-date"><span>JAN</span><strong>31</strong><small>SUN</small></div>
+              <div class="schedule-details"><span class="schedule-time">2:00 PM — 4:00 PM</span><h3>InnovateX</h3><span class="schedule-venue">Mini Auditorium</span></div>
+              <span class="schedule-number">03</span>
+            </article>
+            <article class="schedule-row">
+              <div class="schedule-date"><span>FEB</span><strong>05</strong><small>FRI</small></div>
+              <div class="schedule-details"><span class="schedule-time">11:00 AM — 1:00 PM</span><h3>Design Thinking, Made Simple</h3><span class="schedule-venue">Design Studio, Room 12</span></div>
+              <span class="schedule-number">04</span>
+            </article>
+            <p class="schedule-note"><span aria-hidden="true">✦</span> Come 10 minutes early to grab a seat and say hello.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section register-section" id="register">
+        <div class="container register-grid">
+          <div class="register-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> YOUR SEAT IS WAITING</p>
+            <h2>Make this the<br>semester you <span class="highlight">try.</span></h2>
+            <p>Pick a workshop, fill in a few details, and you’re all set. It’s free to join, and beginners are always welcome.</p>
+            <div class="register-promise"><span aria-hidden="true">✳</span><span><strong>Just you, as you are.</strong><br>No prep work. No special equipment. No pressure.</span></div>
+          </div>
+          <form class="registration-form" id="registration-form" novalidate>
+            <h3>Let’s get you in</h3>
+            <p class="form-intro">A few quick details and you’re on your way.</p>
+            <div class="form-field">
+              <label for="name">Your name</label>
+              <input id="name" name="name" type="text" autocomplete="name" placeholder="e.g. Alex Morgan" required minlength="2">
+              <span class="field-error" id="name-error"></span>
+            </div>
+            <div class="form-field">
+              <label for="email">College email</label>
+              <input id="email" name="email" type="email" autocomplete="email" placeholder="you@college.edu" required>
+              <span class="field-error" id="email-error"></span>
+            </div>
+            <div class="form-field">
+              <label for="department">Your department</label>
+              <select id="department" name="department" required>
+                <option value="" selected disabled>Choose your department</option>
+                <option>Arts &amp; Humanities</option>
+                <option>Business &amp; Management</option>
+                <option>Computer Science &amp; IT</option>
+                <option>Engineering</option>
+                <option>Science</option>
+                <option>Other</option>
+              </select>
+              <span class="field-error" id="department-error"></span>
+            </div>
+            <div class="form-field">
+              <label for="workshop">Choose a workshop</label>
+              <select id="workshop" name="workshop" required>
+                <option value="" selected disabled>Pick the one that sounds fun</option>
+                <option value="coding">Creative Coding for Beginners · Jan 15</option>
+                <option value="presentation">Your First Great Presentation · Jan 22</option>
+                <option value="innovatex">InnovateX · Jan 31</option>
+                <option value="design">Design Thinking, Made Simple · Feb 5</option>
+              </select>
+              <span class="field-error" id="workshop-error"></span>
+            </div>
+            <button class="button form-submit" type="submit">Register now <span aria-hidden="true">↗</span></button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            <p class="form-demo-note">Demo form: your details are checked in this browser but aren't sent or saved.</p>
+          </form>
+        </div>
+      </section>
+
+      <section class="contact-strip" id="contact">
+        <div class="container contact-inner">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-dot"></span> NEED A HAND?</p>
+            <h2>Questions? We’re all ears.</h2>
+          </div>
+          <p>Not sure which workshop is for you? Ask the Student Activities Office — we’d love to help.</p>
+          <a class="button button-outline" href="mailto:workshops@yourcollege.edu">Say hello <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <a class="brand footer-brand" href="#home">
+          <span class="brand-mark" aria-hidden="true">C</span>
+          <span>campus<span class="brand-accent">craft</span></span>
+        </a>
+        <p>Good ideas grow better together.<br><span>Student Activities Office · Your College</span></p>
+        <div class="footer-contact"><a href="mailto:workshops@yourcollege.edu">workshops@yourcollege.edu</a><a href="tel:+910000000000">+91 00000 00000</a></div>
+        <a class="back-top" href="#home">Back to top ↑</a>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2027 CampusCraft · Made for curious minds.</span>
+        <span>Replace sample contact details with your college’s information.</span>
+      </div>
+    </footer>
+  </body>
+</html>
